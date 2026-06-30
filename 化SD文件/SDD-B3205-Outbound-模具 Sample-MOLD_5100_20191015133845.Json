@@ -1,0 +1,91 @@
+{
+    "DATA": [
+        {
+            "MOULDM": [
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+                    "MOULD_NO": "03713",
+					"ZZGENDER": "M",
+                    "BRAND_ID": "30",
+                    "PROD_QTY": "160",
+                    "UNIT_QTY": "1"
+                }
+            ],
+            "MOULD_SERIES": [
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+					"ZZGENDER": "M",
+                    "MOULD_NO": "03713",
+                    "PROD_QTY": "165",
+                    "PART_NO": "00002",
+					"ARTIC_COLOR": "WHITE/UNIV GOLD-COURT PURPLE",
+					"ARTIC_NM": "JORDAN BIG FUND",
+                    "ARTIC_NO": "BV6434-105"
+                },
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+					"ZZGENDER": "M",
+                    "MOULD_NO": "03713",
+                    "PROD_QTY": "165",
+                    "PART_NO": "00002",
+					"ARTIC_COLOR": "COOL GREY/WHITE-WOLF GREY",
+					"ARTIC_NM": "AIR FOAMPOSITE PRO",
+                    "ARTIC_NO": "624041-009"
+                },
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+					"ZZGENDER": "M",
+                    "MOULD_NO": "03713",
+                    "PROD_QTY": "105",
+                    "PART_NO": "00002",
+					"ARTIC_COLOR": "BLACK/VARSITY RED-DANDELION",
+					"ARTIC_NM": "JORDAN 6 RINGS",
+                    "ARTIC_NO": "323432-015"                                      
+                }
+            ],
+            "MOULD_NUMM": [
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+                    "MOULD_NO": "03713",
+					"ZZGENDER": "M",
+                    "MOULD_NUM": "001",
+                    "MOULD_DESC": "3-A5A",
+                    "MOULD_BARCODE": "03713-3-A5A",
+                    "UNIT_QTY": "2",
+                    "STOP_MK": "N",
+                    "DOUBLE_MK": "N",
+                    "EFFECTIVE_DATE": "00000000"
+                }
+            ],
+            "MOULD_NUMD": [
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+                    "MOULD_NO": "03713",
+					"ZZGENDER": "M",
+                    "PART_NO": "00002",
+                    "MOULD_NUM": "001",
+                    "MOULD_SIZE": "M_3.5/W_5",
+                    "UNIT_QTY": "1",
+                    "BAD_QTY": "0"
+                },
+                {
+                    "FACT_NO": "6000",
+                    "PROD_TYPE": "HR00",
+                    "MOULD_NO": "03713",
+					"ZZGENDER": "M",
+                    "PART_NO": "00002",
+                    "MOULD_NUM": "001",
+                    "MOULD_SIZE": "M4_/W_5.5",
+                    "UNIT_QTY": "1",
+                    "BAD_QTY": "0"
+                }
+            ]
+        }
+    ]
+}

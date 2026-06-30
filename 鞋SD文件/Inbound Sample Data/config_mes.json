@@ -1,0 +1,17 @@
+{
+  "SMTP_SERVER": "webmail.pyv.com.vn",
+  "SMTP_PORT": "25",
+  "ADMIN_EMAIL": "pb.baphuoc@pyv.com.vn;pb.lehanh@pyv.com.vn",
+  "MAIL_USERNAME": "chemit_service@pyv.com.vn",
+  "MAIL_PASSWORD": "",
+  "SENDMAIL": "Y",
+  "RDB": {
+    "DEV": {
+      "HOST": "pgdblab01.pouchen.com",
+      "PORT": "5432",
+      "SID": "cmfdb",
+      "USERNAME": "cmf_edc",
+      "PASSWORD": "FHYR9FR9"
+    }
+  }
+}
